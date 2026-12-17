@@ -183,6 +183,144 @@
         "images/products/w-nike-vomero-18-1.jpg"
       ],
       "added": "2026-12-17"
+    },
+    {
+      "id": "acg-top",
+      "name": "ACG(TOP)",
+      "brand": "",
+      "price": 2000,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/acg-top-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "air-max-95-pants",
+      "name": "AIR+MAX+95(PANTS)",
+      "brand": "",
+      "price": 1000,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/air-max-95-pants-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "fly-cap",
+      "name": "FLY+CAP",
+      "brand": "",
+      "price": 500,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/fly-cap-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "fly-cap-pink",
+      "name": "FLY+CAP(PINK).",
+      "brand": "",
+      "price": 500,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/fly-cap-pink-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "fly-cap-white",
+      "name": "FLY+CAP(White)",
+      "brand": "",
+      "price": 500,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/fly-cap-white-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "trk-suit",
+      "name": "TRK+SUIT",
+      "brand": "",
+      "price": 1000,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/trk-suit-1.jpg"
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
