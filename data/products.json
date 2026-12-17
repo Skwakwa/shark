@@ -1,3 +1,73 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "airmax95-gs",
+      "name": "AIRMAX95 (GS)",
+      "brand": "",
+      "price": 1800,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/airmax95-gs-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "nikemind",
+      "name": "NIKEMIND",
+      "brand": "",
+      "price": 1100,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/nikemind-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "niketech",
+      "name": "Niketech",
+      "brand": "",
+      "price": 1000,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/niketech-1.jpg"
+      ],
+      "added": "2026-12-17"
+    }
+  ]
 }
