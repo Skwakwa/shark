@@ -68,6 +68,121 @@
         "images/products/niketech-1.jpg"
       ],
       "added": "2026-12-17"
+    },
+    {
+      "id": "air-jordan-1-mid-se",
+      "name": "AIR+JORDAN+1+MID+SE",
+      "brand": "",
+      "price": 1700,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/air-jordan-1-mid-se-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "nike-air-max-plus",
+      "name": "NIKE+AIR+MAX+PLUS",
+      "brand": "",
+      "price": 1700,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/nike-air-max-plus-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "nike-air-max-plus-white",
+      "name": "NIKE+AIR+MAX+PLUS(WHITE)",
+      "brand": "",
+      "price": 1700,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/nike-air-max-plus-white-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "niketracksuit",
+      "name": "NIKETRACKSUIT",
+      "brand": "",
+      "price": 2200,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/niketracksuit-1.jpg"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "w-nike-vomero-18",
+      "name": "W+NIKE+VOMERO+18",
+      "brand": "",
+      "price": 2000,
+      "sale_price": null,
+      "sizes": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "",
+      "status": "available",
+      "images": [
+        "images/products/w-nike-vomero-18-1.jpg"
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
