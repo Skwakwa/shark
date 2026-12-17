@@ -19,7 +19,7 @@ INCOMING, FAILED = ROOT / "incoming", ROOT / "incoming" / "failed"
 IMG_DIR = ROOT / "images" / "products"
 DB = ROOT / "data" / "products.json"
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+EXTS = {".jpg", ".jpeg", ".png", ".webp", ".avif"}
 MAX_SIDE, MAX_FILE = 1200, 30 * 1024 * 1024
 
 
